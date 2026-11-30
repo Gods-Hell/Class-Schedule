@@ -1,10 +1,10 @@
 {
-  "generated": "30 Nov 2026, 5:00:02 pm",
+  "generated": "30 Nov 2026, 6:00:02 pm",
   "term": "Term V",
   "stats": {
     "dates": 97,
     "subjects": 22,
-    "classes": 821,
+    "classes": 819,
     "guestSessions": 38,
     "gsNotices": 6,
     "quizNotices": 30,
@@ -11398,14 +11398,16 @@
         "CIS Presentation",
         "GTM Quiz-3 30 Minutes",
         "EBEC cancelled",
-        "CR-017 Booked for PGPM-HRfrom 03.00Pm to 04.30PM"
+        "CR-017 Booked for PGPM-HRfrom 03.00Pm to 04.30PM",
+        "ESNVM Cancelled"
       ],
       "gs": [],
       "quiz": [
         "GTM Quiz-3 30 Minutes"
       ],
       "cancel": [
-        "EBEC cancelled"
+        "EBEC cancelled",
+        "ESNVM Cancelled"
       ],
       "slots": [
         [
@@ -11518,14 +11520,10 @@
             "label": "MDPW Gr.1 [PN] CR-015"
           },
           {
-            "type": "cls",
+            "type": "cxl",
             "sub": "ESNVM",
-            "grp": 1,
-            "faculty": [
-              "VKM"
-            ],
-            "room": "CR-008",
-            "label": "ESNVM Gr.1 [VKM] CR-008"
+            "grp": 0,
+            "label": "ESNVM Cancelled"
           }
         ],
         [
@@ -11560,14 +11558,10 @@
             "label": "MDPW Gr.2 [PN] CR-015"
           },
           {
-            "type": "cls",
+            "type": "cxl",
             "sub": "ESNVM",
-            "grp": 2,
-            "faculty": [
-              "VKM"
-            ],
-            "room": "CR-008",
-            "label": "ESNVM Gr.2 [VKM] CR-008"
+            "grp": 0,
+            "label": "ESNVM Cancelled"
           }
         ],
         [
@@ -11703,14 +11697,11 @@
       "date": "03-Dec-2026",
       "remarks": [
         "CIS Presentation",
-        "B2B Make-up",
-        "ESNVM Cancelled"
+        "B2B Make-up"
       ],
       "gs": [],
       "quiz": [],
-      "cancel": [
-        "ESNVM Cancelled"
-      ],
+      "cancel": [],
       "slots": [
         [
           {
@@ -11800,8 +11791,7 @@
               "VKM"
             ],
             "room": "CR-008",
-            "label": "ESNVM Gr.1 [VKM] CR-008",
-            "status": "cancelled"
+            "label": "ESNVM Gr.1 [VKM] CR-008"
           }
         ],
         [
@@ -11844,8 +11834,7 @@
               "VKM"
             ],
             "room": "CR-008",
-            "label": "ESNVM Gr.2 [VKM] CR-008",
-            "status": "cancelled"
+            "label": "ESNVM Gr.2 [VKM] CR-008"
           }
         ],
         [
