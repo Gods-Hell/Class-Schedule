@@ -1,17 +1,17 @@
 {
-  "generated": "2 Dec 2026, 2:00:03 pm",
+  "generated": "2 Dec 2026, 3:00:02 pm",
   "term": "Term V",
   "stats": {
     "dates": 97,
     "subjects": 22,
-    "classes": 819,
+    "classes": 817,
     "guestSessions": 38,
     "gsNotices": 6,
     "quizNotices": 30,
     "cancelNotices": 19,
-    "cancelledClasses": 31,
+    "cancelledClasses": 29,
     "tentativeClasses": 2,
-    "makeupClasses": 20,
+    "makeupClasses": 18,
     "maybeCancelled": 0,
     "events": 171
   },
@@ -10223,17 +10223,6 @@
           },
           {
             "type": "cls",
-            "sub": "MDPW",
-            "grp": 1,
-            "faculty": [
-              "PN"
-            ],
-            "room": "CR-015",
-            "label": "MDPW Gr.1 [PN] CR-015",
-            "status": "cancelled"
-          },
-          {
-            "type": "cls",
             "sub": "ESNVM",
             "grp": 1,
             "faculty": [
@@ -10273,17 +10262,6 @@
             ],
             "room": "CR-014",
             "label": "B2B Gr.2 [ATK] CR-014"
-          },
-          {
-            "type": "cls",
-            "sub": "MDPW",
-            "grp": 2,
-            "faculty": [
-              "PN"
-            ],
-            "room": "CR-015",
-            "label": "MDPW Gr.2 [PN] CR-015",
-            "status": "cancelled"
           },
           {
             "type": "cls",
@@ -11579,12 +11557,13 @@
         [
           {
             "type": "cls",
-            "label": "MDPW Make-up",
             "sub": "MDPW",
-            "grp": 0,
-            "faculty": [],
-            "room": "",
-            "makeup": true
+            "grp": 1,
+            "faculty": [
+              "PN"
+            ],
+            "room": "CR-015",
+            "label": "MDPW Gr.1 [PN] CR-015"
           }
         ],
         []
@@ -11681,12 +11660,13 @@
         [
           {
             "type": "cls",
-            "label": "MDPW Make-up",
             "sub": "MDPW",
-            "grp": 0,
-            "faculty": [],
-            "room": "",
-            "makeup": true
+            "grp": 2,
+            "faculty": [
+              "PN"
+            ],
+            "room": "CR-015",
+            "label": "MDPW Gr.2 [PN] CR-015"
           }
         ],
         []
