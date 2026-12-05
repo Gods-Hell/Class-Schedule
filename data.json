@@ -1,5 +1,5 @@
 {
-  "generated": "5 Dec 2026, 10:00:02 am",
+  "generated": "5 Dec 2026, 11:00:02 am",
   "term": "Term V",
   "stats": {
     "dates": 97,
@@ -11896,7 +11896,9 @@
     "05-Dec-2026": {
       "day": "Sat",
       "date": "05-Dec-2026",
-      "remarks": [],
+      "remarks": [
+        "CR-010 Booked for DPR Class"
+      ],
       "gs": [],
       "quiz": [],
       "cancel": [],
@@ -11990,7 +11992,9 @@
     "07-Dec-2026": {
       "day": "Mon",
       "date": "07-Dec-2026",
-      "remarks": [],
+      "remarks": [
+        "CR-010 Booked for DPR Class"
+      ],
       "gs": [],
       "quiz": [],
       "cancel": [],
@@ -12037,7 +12041,9 @@
     "08-Dec-2026": {
       "day": "Tue",
       "date": "08-Dec-2026",
-      "remarks": [],
+      "remarks": [
+        "CR-010 Booked for DPR Class"
+      ],
       "gs": [],
       "quiz": [],
       "cancel": [],
@@ -12178,7 +12184,9 @@
     "11-Dec-2026": {
       "day": "Fri",
       "date": "11-Dec-2026",
-      "remarks": [],
+      "remarks": [
+        "CR-010 Booked for DPR Class"
+      ],
       "gs": [],
       "quiz": [],
       "cancel": [],
